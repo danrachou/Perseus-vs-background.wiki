@@ -13,3 +13,5 @@
 [SDSS Thumbnail Search](https://skyserver.sdss.org/dr15/en/tools/chart/listinfo.aspx)
 
 [SDSS Navigation Tool](http://skyserver.sdss.org/dr15/en/tools/chart/navi.aspx)
+
+[SDSS PhotoObj Parameters](http://skyserver.sdss.org/dr15/en/help/browser/browser.aspx?cmd=description+PhotoObj+U#&&history=description+PhotoObj+U)
